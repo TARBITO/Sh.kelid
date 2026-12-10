@@ -6,7 +6,7 @@ window.SK_VIDEOS = {
   1:  "https://s41.uupload.ir/files/tarbito1/شاه%20کلید/01-sahm%20man.mp4?play",
   2:  "https://s41.uupload.ir/files/tarbito1/شاه%20کلید/02-madan%20tala.mp4?play",
   3:  "https://s41.uupload.ir/files/tarbito1/شاه%20کلید/03-valed%20kafi.mp4?play",
-  4:  "",
+  4:  "https://s41.uupload.ir/files/tarbito1/شاه%20کلید/04-masheh%20khashm.mp4?play",
   5:  "https://s41.uupload.ir/files/tarbito1/شاه%20کلید/05-hamparvazi.mp4?play",
   6:  "https://s41.uupload.ir/files/tarbito1/شاه%20کلید/06-mesl%20baghban.mp4?play",
   7:  "https://s31.uupload.ir/files/tarbito1/شاه%20کلید/07-kalam%20bi%20nish.mp4?play",
